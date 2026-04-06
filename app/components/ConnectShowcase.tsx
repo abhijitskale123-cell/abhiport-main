@@ -150,14 +150,14 @@ export default function ConnectShowcase() {
       </div>
 
       {/* Main Content Area */}
-      <div className="relative z-10 w-full max-w-5xl px-6 py-24 md:px-12 md:py-32 flex flex-col h-full overflow-y-auto [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
+      <div className="relative z-10 w-full max-w-5xl px-4 py-16 md:px-12 md:py-32 flex flex-col h-full overflow-y-auto [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
 
         {/* Header section */}
         <div className="showcase-header mb-16 md:mb-24 flex flex-col gap-3">
           <span className="text-xs md:text-sm font-mono tracking-[0.4em] text-white/50 uppercase">
             Let's Talk
           </span>
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter uppercase leading-[0.9]" style={{ textShadow: "0 0 40px rgba(255,255,255,0.15)" }}>
+          <h1 className="text-3xl md:text-6xl lg:text-7xl font-black tracking-tighter uppercase leading-[0.9]" style={{ textShadow: "0 0 40px rgba(255,255,255,0.15)" }}>
             Get In<br />Touch
           </h1>
         </div>
@@ -173,7 +173,7 @@ export default function ConnectShowcase() {
               ref={(el) => { cardsRef.current[index] = el; }}
               className={cn(
                 "group relative p-8 md:p-10 rounded-3xl cursor-pointer transition-all duration-500 ease-out flex flex-col justify-between min-h-[220px] overflow-hidden pointer-events-auto",
-                "bg-white/[0.015] backdrop-blur-[24px]", // Glassmorphism base
+                "bg-white/[0.015] backdrop-blur-md md:backdrop-blur-[24px]", // Glassmorphism base
                 "border border-white/[0.05]",
                 "hover:bg-white/[0.03] hover:border-white/[0.15] hover:-translate-y-2 hover:shadow-[0_20px_40px_-20px_rgba(0,0,0,0.8)]",
                 activeCard === index ? "ring-1 ring-white/20 bg-white/[0.04]" : ""
@@ -203,7 +203,7 @@ export default function ConnectShowcase() {
               {/* Bottom Row: Text content */}
               <div className="flex flex-col gap-2 relative z-10">
                 <div className="flex items-center gap-3">
-                  <h3 className="text-xl md:text-2xl font-bold tracking-tight text-white/90 group-hover:text-white transition-colors">
+                  <h3 className="text-lg md:text-2xl font-bold tracking-tight text-white/90 group-hover:text-white transition-colors">
                     {method.label}
                   </h3>
                   <ArrowUpRight className="w-5 h-5 text-white/0 group-hover:text-white/50 transition-all duration-300 transform -translate-x-2 translate-y-2 group-hover:translate-x-0 group-hover:translate-y-0" />

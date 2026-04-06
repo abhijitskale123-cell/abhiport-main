@@ -205,14 +205,14 @@ export default function ProjectShowcase() {
       </div>
 
       {/* Main Content Scrollable Area */}
-      <div className="relative z-10 w-full max-w-5xl px-6 py-24 md:px-12 md:py-32 flex flex-col h-full overflow-y-auto [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
+      <div className="relative z-10 w-full max-w-5xl px-4 py-16 md:px-12 md:py-32 flex flex-col h-full overflow-y-auto [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
 
         {/* Header section */}
         <div className="showcase-header mb-16 md:mb-24 flex flex-col gap-3">
           <span className="text-xs md:text-sm font-mono tracking-[0.4em] text-white/50 uppercase">
             Projects
           </span>
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter uppercase leading-[0.9]" style={{ textShadow: "0 0 40px rgba(255,255,255,0.15)" }}>
+          <h1 className="text-3xl md:text-6xl lg:text-7xl font-black tracking-tighter uppercase leading-[0.9]" style={{ textShadow: "0 0 40px rgba(255,255,255,0.15)" }}>
             Selected<br />Experiences
           </h1>
         </div>
@@ -225,7 +225,7 @@ export default function ProjectShowcase() {
               ref={(el) => { cardsRef.current[index] = el; }}
               className={cn(
                 "group relative p-6 md:p-8 rounded-2xl cursor-pointer transition-all duration-500 ease-out",
-                "bg-white/[0.015] backdrop-blur-[24px]", // Glassmorphism base
+                "bg-white/[0.015] backdrop-blur-md md:backdrop-blur-[24px]", // Glassmorphism base
                 "border-t border-l border-white/[0.05] border-b-transparent border-r-transparent", // Asymmetric light-catch border
                 "hover:bg-white/[0.025] hover:border-white/[0.12] hover:scale-[1.015]", // Hover state
                 activeCard === index ? "ring-1 ring-cyan-500/40 bg-white/[0.04] scale-[1.015]" : "" // Active click scale
@@ -253,7 +253,7 @@ export default function ProjectShowcase() {
                 <div className="flex flex-col gap-3 md:gap-4 flex-1">
                   <div className="flex items-center gap-4 mb-1">
                     <span className="text-sm font-mono text-cyan-400/60 font-medium tracking-widest">{project.id}</span>
-                    <h3 className="text-2xl md:text-3xl font-bold tracking-tight text-white/90 group-hover:text-white transition-colors drop-shadow-md">
+                    <h3 className="text-xl md:text-3xl font-bold tracking-tight text-white/90 group-hover:text-white transition-colors drop-shadow-md">
                       {project.name}
                     </h3>
                   </div>
@@ -295,7 +295,7 @@ export default function ProjectShowcase() {
               <span className="w-1.5 h-1.5 rounded-full bg-cyan-400/80 animate-pulse shadow-[0_0_10px_rgba(34,211,238,0.8)]" />
               Tech Stack
             </span>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight uppercase" style={{ textShadow: "0 0 30px rgba(255,255,255,0.05)" }}>
+            <h2 className="text-2xl md:text-4xl lg:text-5xl font-bold tracking-tight uppercase" style={{ textShadow: "0 0 30px rgba(255,255,255,0.05)" }}>
               Tools & <span className="text-white/60">Technologies</span>
             </h2>
           </div>
